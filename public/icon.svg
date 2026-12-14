@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#107C41"/>
+  <rect x="64" y="64" width="384" height="384" rx="72" fill="#0E6B38" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="8"/>
+  <!-- Spreadsheet grid card -->
+  <rect x="132" y="116" width="248" height="280" rx="24" fill="#FFFFFF"/>
+  <!-- Top header bar inside sheet -->
+  <path d="M132 140C132 126.745 142.745 116 156 116H356C369.255 116 380 126.745 380 140V176H132V140Z" fill="#E6F4EC"/>
+  <!-- Grid lines -->
+  <line x1="132" y1="228" x2="380" y2="228" stroke="#CBD5E1" stroke-width="8"/>
+  <line x1="132" y1="284" x2="380" y2="284" stroke="#CBD5E1" stroke-width="8"/>
+  <line x1="132" y1="340" x2="380" y2="340" stroke="#CBD5E1" stroke-width="8"/>
+  <line x1="216" y1="176" x2="216" y2="396" stroke="#CBD5E1" stroke-width="8"/>
+  <line x1="298" y1="176" x2="298" y2="396" stroke="#CBD5E1" stroke-width="8"/>
+  <!-- Active cell highlight -->
+  <rect x="216" y="228" width="82" height="56" fill="#107C41" fill-opacity="0.18" stroke="#107C41" stroke-width="10"/>
+  <!-- Green X badge -->
+  <rect x="88" y="180" width="144" height="152" rx="24" fill="#107C41" stroke="#FFFFFF" stroke-width="10"/>
+  <path d="M130 220L190 292M190 220L130 292" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round"/>
+</svg>
